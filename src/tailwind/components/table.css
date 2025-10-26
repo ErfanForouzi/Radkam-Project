@@ -1,0 +1,69 @@
+.table {
+    @apply border-collapse border-spacing-0 w-full text-base;
+   
+    th,td{
+        @apply p-2;
+    }
+    &-primary thead tr th{
+        @apply  bg-primary  border-primary ;
+    }
+    &-info thead tr th{
+        @apply  bg-info  border-info;
+    }
+    &-success thead tr th{
+        @apply  bg-success  border-success;
+    }
+    &-success tbody tr th{
+        @apply   border-success;
+    }
+    &-primary tbody tr th{
+        @apply   border-primary;
+    }
+    &-error tbody tr th{
+        @apply   border-error;
+    }
+    &-info tbody tr th{
+        @apply   border-info;
+    }
+    &-success tbody tr td{
+        @apply   border-success;
+    }
+    &-primary tbody tr td{
+        @apply   border-primary;
+    }
+    &-error tbody tr td{
+        @apply   border-error;
+    }
+    &-info tbody tr td{
+        @apply   border-info;
+    }
+    &-error thead tr th{
+        @apply  bg-error  border-error;
+    }
+    &-primary thead th{
+        @apply  text-primary-content;
+    }
+    &-info thead th{
+        @apply  text-info-content;
+    }
+    &-success thead th{
+        @apply  text-success-content;
+    }
+    &-error thead th{
+        @apply  text-error-content;
+    }
+    &-primary tbody td,thead th,thead td,thead {
+        @apply border-b  border-primary-content;
+    }
+    &-success tbody td,thead th,thead td,thead {
+        @apply border-b  border-success-content;
+    }
+    &-error tbody td,thead th,thead td,thead {
+        @apply border-b  border-error;
+    }
+    &-info tbody td,thead th,thead td,thead {
+        @apply border-b  border-info;
+    }
+  }
+  
+  
